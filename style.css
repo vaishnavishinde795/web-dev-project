@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+}
+
+.header-section {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.tagline {
+    color: #666;
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #667eea;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 10px;
+}
+
+.form-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.search-section {
+    margin-bottom: 25px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1em;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+.search-section input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.form-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    flex: 1;
+    min-width: 150px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+button {
+    padding: 10px 25px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #764ba2;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.attendance-section {
+    margin-bottom: 30px;
+}
+
+.date-section {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.date-section label {
+    font-weight: 600;
+    color: #333;
+}
+
+.date-section input[type="date"] {
+    flex: 0 1 200px;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.attendance-table thead {
+    background: #667eea;
+    color: white;
+}
+
+.attendance-table th,
+.attendance-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.attendance-table tbody tr:hover {
+    background: #f0f0f0;
+}
+
+.attendance-table tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+input[type="radio"] {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+.btn-delete {
+    background: #e74c3c;
+    padding: 8px 15px;
+    font-size: 0.9em;
+}
+
+.btn-delete:hover {
+    background: #c0392b;
+}
+
+.summary-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#summary {
+    color: #555;
+    line-height: 1.6;
+}
+
+.summary-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.btn-export {
+    background: #27ae60;
+    margin-right: 10px;
+    width: 48%;
+}
+
+.btn-export:hover {
+    background: #229954;
+}
+
+.btn-stats {
+    background: #3498db;
+    margin-right: 10px;
+    width: 48%;
+}
+
+.btn-stats:hover {
+    background: #2980b9;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    width: 48%;
+}
+
+.btn-clear:hover {
+    background: #c0392b;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.button-group button {
+    flex: 1;
+    min-width: 150px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .form-group {
+        flex-direction: column;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"] {
+        min-width: 100%;
+    }
+
+    .attendance-table th,
+    .attendance-table td {
+        padding: 8px 10px;
+        font-size: 0.9em;
+    }
+
+    .btn-export,
+    .btn-clear {
+        width: 100%;
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+}
+
+.percent-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.percent-badge.high {
+    background: #d4edda;
+    color: #155724;
+}
+
+.percent-badge.medium {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.percent-badge.low {
+    background: #f8d7da;
+    color: #721c24;
+}
